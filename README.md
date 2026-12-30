@@ -55,7 +55,7 @@ The Power BI dashboard includes:
 
 The analysis identified several patterns:
 
-- Customers with shorter tenure (0–12 months) have a high churn rate of **47.44%**, highlighting the importance of early customer engagement.
+- Customers with shorter tenure (0–12 months) have a high churn rate of **47.44% (1,037 out of 2,186 customers)**, highlighting the importance of early customer engagement and onboarding strategies.
 - Customers with monthly charges between **$70 and $99.99** have a churn rate of **37.91%**, the highest among the monthly charge segments analyzed.
 - Customers with monthly charges below **$35** have a comparatively lower churn rate of **10.86%**.
 
