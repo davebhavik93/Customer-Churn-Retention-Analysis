@@ -22,11 +22,11 @@ The project demonstrates an end-to-end Business Analyst workflow, including busi
 | PostgreSQL | Data quality checks and business analysis |
 | Python (Pandas) | Data cleaning and exploratory data analysis |
 | Jupyter Notebook | Python analysis and documentation |
-| Microsoft Excel | Data dictionary and stakeholder analysis | 
+| Microsoft Excel | Data dictionary and stakeholder analysis |
 
 ## Dashboard Preview
 
-![Customer Churn Retention Dashboard](Screenshots/Customer%20Churn%20Retention%20Dashbaord.png)
+![Customer Churn Retention Dashboard](Screenshots/Customer%20Churn%20Retention%20Dashbaord1.png)
 
 The Power BI dashboard includes:
 
