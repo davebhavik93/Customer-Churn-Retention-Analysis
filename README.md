@@ -22,7 +22,7 @@ The project demonstrates an end-to-end Business Analyst workflow, including busi
 | PostgreSQL | Data quality checks and business analysis |
 | Python (Pandas) | Data cleaning and exploratory data analysis |
 | Jupyter Notebook | Python analysis and documentation |
-| Microsoft Excel | Data dictionary and stakeholder analysis |
+| Microsoft Excel | Data dictionary and stakeholder analysis | 
 
 ## Dashboard Preview
 
